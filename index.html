@@ -1,56 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>NabotPro Clone Dashboard</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <title>NabotPro Clone Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <div class="sidebar">
-    <h2>⚡ NabotPro</h2>
-
-    <a href="#">📊 Dashboard</a>
-    <a href="#">📡 Signals</a>
-    <a href="#">💎 VIP</a>
-    <a href="#">💰 Referral</a>
-  </div>
-
-  <div class="main">
-
-    <h1>📊 Trading Dashboard</h1>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Total Users</h3>
-        <p id="users">0</p>
-      </div>
-
-      <div class="card">
-        <h3>VIP Users</h3>
-        <p id="vip">0</p>
-      </div>
-
-      <div class="card">
-        <h3>Signals</h3>
-        <p id="signals">0</p>
-      </div>
-
-      <div class="card">
-        <h3>Revenue</h3>
-        <p id="revenue">$0</p>
-      </div>
-
+    <div class="sidebar">
+        <h2>⚡ NabotPro</h2>
+        <a href="#">📊 Dashboard</a>
+        <a href="#">📈 Signals</a>
+        <a href="#">💎 VIP</a>
+        <a href="#">💰 Referral</a>
     </div>
 
-    <h2>📡 Live Signals</h2>
+    <div class="main">
+        <h2>📊 Trading Dashboard</h2>
+        
+        <p><b>Total Users</b></p>
+        <h3 id="total-users">0</h3>
 
-    <div id="signalBox"></div>
+        <p><b>VIP Users</b></p>
+        <h3 id="vip-users">0</h3>
 
-  </div>
+        <p><b>Signals</b></p>
+        <h3 id="signals">0</h3>
 
-  <script src="script.js"></script>
+        <p><b>Revenue</b></p>
+        <h3 id="revenue">$0</h3>
+
+        <h2>🔹 Live Signals</h2>
+        <div id="live-signals">Loading live data...</div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
